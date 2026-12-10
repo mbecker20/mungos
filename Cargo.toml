@@ -2,7 +2,7 @@
 [package]
 name = "mungos"
 description = "MongoDB in rust, simplified."
-version = "3.9.1"
+version = "3.11.0"
 edition = "2021"
 repository = "https://github.com/mbecker20/mungos"
 license = "MIT"
@@ -10,10 +10,10 @@ license = "MIT"
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
 [dependencies]
-serde_derive = "1.0.229"
+serde_derive = "1.0.230"
 urlencoding = "2.1.3"
 futures = "0.3.34"
-mongodb = "3.9.1"
-anyhow = "1.0.104"
-serde = "1.0.229"
+mongodb = "3.11.0"
+anyhow = "1.0.105"
+serde = "1.0.230"
 envy = "0.4.2"
